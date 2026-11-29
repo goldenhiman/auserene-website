@@ -12,7 +12,7 @@ export const APP_STORE_URL = "https://apps.apple.com/in/app/auserene-ai-journal-
 // They go into the Organization's sameAs so search and AI engines can tell
 // this Auserene apart from anything else with the name.
 export const SAME_AS: string[] = [
-  "https://www.instagram.com/auserene_app/",
+  "https://www.instagram.com/withauserene/",
   "https://x.com/ausereneapp",
   APP_STORE_URL,
 ].filter(Boolean);
