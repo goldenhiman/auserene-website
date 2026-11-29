@@ -21,7 +21,7 @@ Key facts:
 - Long-term memory you can read: the You tab lists what Auserene has learned (what helps, what matters, what gets to you, open threads) in plain sentences you can edit or delete, plus a three-month heatmap
 - Personalized meditation: a guided meditation written from your day, 5, 15 or 25 minutes, read aloud with your name; 8 guided journeys (sleep, anxious mind, focus, self-kindness and more); 11 ambient sounds; plays offline
 - Habit goals: identity-first goals with a 21, 42 or 64-day finish line; missed days are never marked red; no streaks
-- People in your life: a page for each person, with shared moments and birthday reminders; "my sister" always means the right person
+- People in your life: a page for each person, with shared moments; "my sister" always means the right person
 - Lines worth keeping: save a line from a chat and share it as a quote card
 - iPhone and iPad extras: Home Screen widgets, Face ID lock, reminders, replies read aloud, incognito chats, a look that follows the time of day
 - Apple Watch companion: haptic breathing that keeps going with your wrist down, a check-in on today's habit goals, mood logging with the Digital Crown, and a quick note

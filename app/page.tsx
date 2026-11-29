@@ -81,7 +81,7 @@ const ALSO = [
   {
     icon: "couple",
     title: "People",
-    body: "A page for everyone who matters, with shared moments and birthday reminders. “My sister” always means the right person.",
+    body: "A page for everyone who matters, with shared moments. “My sister” always means the right person.",
   },
   {
     icon: "jar",

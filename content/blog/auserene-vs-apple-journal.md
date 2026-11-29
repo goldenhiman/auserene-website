@@ -7,7 +7,7 @@ We make Auserene, so we're biased, and we've tried to earn your trust anyway. Ev
 - **Auserene talks back.** You leave notes through the day, and in the evening it asks about the parts that matter, then writes the entry from your answers. Apple Journal suggests moments and prompts, and the writing is up to you.
 - **It remembers you, and shows you what it remembers.** The You tab lists what Auserene has learned in plain sentences you can edit or delete. Apple's Journal guide doesn't describe any memory across entries.
 - **You get a meditation made from your own day.** Apple Journal has no meditation, breathing or guided audio.
-- **The people in your life get their own pages**, with shared moments, birthday reminders and insights into how things are going with each of them.
+- **The people in your life get their own pages**, with shared moments and insights into how things are going with each of them.
 - **Your patterns turn into habits.** An insight from the You tab becomes a habit goal with a 21, 42 or 64-day finish line. No streaks to break.
 - **It's on your wrist.** The Apple Watch app breathes with you, logs a mood, checks in on habits and takes a quick note.
 - **Voice works in your language.** Voice notes up to 10 minutes, transcribed in over 100 languages. Apple Journal's transcription is English only.
@@ -26,7 +26,7 @@ Apple Journal is good at noticing your day. Here's what Auserene does with it, o
 
 **9:45 p.m.** You make tonight's meditation. Fifteen minutes, ocean waves underneath, your name said the way you say it, and the part about noticing the good is about lunch with Dev, not a script recorded for millions of people.
 
-**The next morning.** The You tab has a new line under what matters to you, something like "time with old friends, even when it's hard to schedule." Keep it, edit it or delete it. Dev's page holds the lunch, and over the weeks it builds insights into how things are between you. Add his birthday and the reminder is set.
+**The next morning.** The You tab has a new line under what matters to you, something like "time with old friends, even when it's hard to schedule." Keep it, edit it or delete it. Dev's page holds the lunch, and over the weeks it builds insights into how things are between you.
 
 **Sunday.** Week in review looks back on all seven days. If "seeing friends" keeps turning up under what seems to help, you turn that insight into a habit goal: someone who keeps in touch, one message to a friend, Sunday evening, a finish line of 21 days. You check in with a tap on your phone or your watch. A missed day never turns red.
 
@@ -43,7 +43,7 @@ That's the difference. Apple Journal would have suggested the lunch photo as a m
 | AI | A conversation that asks follow-up questions, 13 guided conversations, "Help me write" starting lines | On-device Journaling Suggestions; Writing Prompts with Apple Intelligence on iOS 27 (iPhone 15 Pro or later) |
 | Meditation | A guided meditation written from your day (5, 15 or 25 minutes), 8 guided journeys, 11 ambient sounds, offline playback | None |
 | Memory across entries | Every memory listed in plain sentences you can edit or delete; knows who's who | Not stated in Apple's guide |
-| People | A page for each person: shared moments, birthday reminders, relationship insights | Journaling Suggestions can draw on people you texted or called; pages for people not stated |
+| People | A page for each person: shared moments, relationship insights | Journaling Suggestions can draw on people you texted or called; pages for people not stated |
 | Goals and habits | Habit goals from an insight, 21, 42 or 64-day finish line, check in from your watch; no streaks | Insights with streaks, scheduled or Smart reminders |
 | Mood and patterns | Slider plus a 120+ word Feelings Wheel with causes, moods by month, what seems to help, week in review, 3-month heatmap | State of mind slider and feeling words, saved to the Health app |
 | Guided content | 13 guided conversations, personal conversation ideas, 8 guided journeys | Reflection prompts about things like gratitude and purpose |
@@ -64,7 +64,7 @@ Auserene is an AI journal for iPhone and iPad, with a companion app for Apple Wa
 - **A meditation from your day.** 5, 15 or 25 minutes, written from tonight's conversation, read with your name, with 11 ambient sounds to mix underneath. It plays offline once you've heard it.
 - **Chat any time.** A conversation that already knows your people and your context. Share a photo, have replies read aloud, or go incognito. When you don't know where to start, 13 guided conversations (untangle a thought, settle your body, three good things, think it through) and personal conversation ideas written from what you've talked about lately.
 - **Memory you can read.** The You tab lists what Auserene has learned: what seems to help, what matters to you, what gets to you, threads still open. Edit or delete any line.
-- **People.** A page for everyone who matters, filled with the moments you share and insights built from what you've said about them, plus birthday reminders.
+- **People.** A page for everyone who matters, filled with the moments you share and insights built from what you've said about them.
 - **Habit goals.** Start from who you want to be, or from an insight in the You tab. No streaks to break.
 - **Moods and patterns.** A Feelings Wheel of more than 120 words and what caused each feeling, moods month by month, a week in review, and a heatmap of your last three months.
 - **Lines worth keeping.** Press and hold any line to keep it, and share it as a quote card.

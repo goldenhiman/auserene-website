@@ -8,7 +8,7 @@ We make Auserene, so we're biased, and we've tried to earn your trust anyway. Ev
 - **The AI is the whole practice, not an add-on tier.** Day One put all its AI in Gold in March 2026. In Auserene the conversation is the center, and it starts from the notes you already left.
 - **You can read everything Auserene remembers about you, and fix it.** Day One says you can't review or delete Daily Chat memories in its iPhone, iPad or Mac apps.
 - **You get a meditation made from your own day.** Day One doesn't list meditation, breathing or a mood tracker.
-- **The people in your life get their own pages**, with shared moments, birthday reminders and insights into how things are going with each of them.
+- **The people in your life get their own pages**, with shared moments and insights into how things are going with each of them.
 - **Your patterns turn into habits.** Moods with causes, a week in review, and insights you can turn into habit goals with no streaks to break.
 - **Your Apple Watch is part of the loop.** It breathes with you, logs a mood, checks in on habits and takes a quick note.
 
@@ -26,7 +26,7 @@ Day One is great at keeping the moments of a life. Here's what Auserene does wit
 
 **9:45 p.m.** You make tonight's meditation. Five minutes, ocean waves underneath, your name said the way you say it, and the part about holding on to what matters is about Maya, not a script recorded for millions of people.
 
-**The next morning.** The You tab has a new line under what matters to you, something like "old friendships, and keeping them close." Keep it, edit it or delete it. Maya now has a page that holds the lunch, and over the months it builds insights into how things are between you. Add her birthday and the reminder is set.
+**The next morning.** The You tab has a new line under what matters to you, something like "old friendships, and keeping them close." Keep it, edit it or delete it. Maya now has a page that holds the lunch, and over the months it builds insights into how things are between you.
 
 **Sunday.** Week in review looks back on all seven days. If "time with old friends" keeps turning up under what seems to help, you turn that insight into a habit goal: someone who keeps in touch, the practice of messaging one old friend, Sunday evening, a finish line of 42 days. You check in with a tap on your phone or your watch. A missed day never turns red.
 
@@ -43,7 +43,7 @@ That's the difference. Day One would have kept the photo, safely, for years. Aus
 | AI | Premium: evening and anytime conversations, 13 guided conversations, personal conversation ideas | Gold only: Daily Chat, Go Deeper prompts, entry highlights, title suggestions, image generation, summaries |
 | Meditation | A guided meditation written from your day (5, 15 or 25 minutes), 8 guided journeys, 11 ambient sounds, offline playback | Not listed |
 | AI memory | Every memory listed in plain sentences you can edit or delete; knows who's who | Daily Chat memories of routines, relationships and themes; can't be reviewed or deleted in the iPhone, iPad or Mac apps |
-| People | A page for each person with shared moments, birthday reminders and relationship insights | Not stated |
+| People | A page for each person with shared moments and relationship insights | Not stated |
 | Goals and habits | Habit goals from an insight, 21, 42 or 64-day finish line, check in from your watch; no streaks | Streaks |
 | Mood and patterns | Slider plus a 120+ word Feelings Wheel with causes, moods by month, what seems to help, week in review, 3-month heatmap | Not listed |
 | Guided content | 13 guided conversations, personal conversation ideas, 8 guided journeys | Daily prompts, templates, Go Deeper prompts on Gold |
@@ -65,7 +65,7 @@ Auserene is an AI journal for iPhone and iPad, with a companion app for Apple Wa
 - **A meditation from your day.** 5, 15 or 25 minutes, written from tonight's conversation, read with your name, with 11 ambient sounds to mix underneath. It plays offline once you've heard it.
 - **Chat any time.** A conversation that already knows your people and your context. Share a photo, have replies read aloud, or go incognito. When you don't know where to start, 13 guided conversations (untangle a thought, three good things, think it through, put something down) and personal conversation ideas written from what you've talked about lately.
 - **Memory you can read.** The You tab lists what Auserene has learned: what seems to help, what matters to you, what gets to you, threads still open. Edit or delete any line.
-- **People.** A page for everyone who matters, filled with the moments you share and insights built from what you've said about them, plus birthday reminders.
+- **People.** A page for everyone who matters, filled with the moments you share and insights built from what you've said about them.
 - **Habit goals.** Start from who you want to be, or from an insight in the You tab. No streaks to break.
 - **Moods and patterns.** A Feelings Wheel of more than 120 words and what caused each feeling, moods month by month, a week in review, and a heatmap of your last three months.
 - **Lines worth keeping.** Press and hold any line to keep it, and share it as a quote card.

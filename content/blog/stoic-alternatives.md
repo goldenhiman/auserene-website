@@ -10,7 +10,7 @@ A note on names. This guide is about Stoic, the journaling app at getstoic.com, 
 - **Your meditation is written from your own day.** Stoic's are a library, the same for everyone.
 - **You talk instead of filling in a form.** Leave fragments during the day, talk for ten minutes at night, and the conversation becomes the entry.
 - **You can read everything the AI remembers, and fix it.** Stoic doesn't state whether you can see or edit what its AI keeps.
-- **Your people get their own pages**, with shared moments, birthday reminders and relationship insights.
+- **Your people get their own pages**, with shared moments and relationship insights.
 - **Habit goals with a finish line, not a streak.** A missed day is never red.
 - **One clear price.** $11.99 a month or $105.99 a year, everything included, seven days free.
 
@@ -65,7 +65,7 @@ Auserene is an AI journal for iPhone and iPad, with a companion Apple Watch app.
 
 **9:45 p.m.** You make tonight's meditation. Five minutes, a Tibetan bowl underneath, your name said the way you say it, and the part about holding on lightly is about Priya, not a script recorded for anyone.
 
-**The next morning.** The You tab has a new line under what matters to you, something like "saying the real thing before people leave." Keep it, edit it or delete it. Priya's page holds the moment, and her birthday reminder is already set.
+**The next morning.** The You tab has a new line under what matters to you, something like "saying the real thing before people leave." Keep it, edit it or delete it. Priya's page holds the moment.
 
 **Sunday.** Week in review looks back on the last seven days. If "a call with an old friend" keeps showing up under what seems to help, you turn that insight into a habit goal with a 21-day finish line, and check in by tapping a dot on your phone or your watch. A missed day never turns red.
 
@@ -78,7 +78,7 @@ Stoic's reflections ask everyone the same questions. Auserene's evening starts f
 - **A meditation from your day.** 5, 15 or 25 minutes, written from tonight's conversation, read with your name, with 11 ambient sounds underneath. Offline once you've heard it, and breathing keeps running on the Lock Screen.
 - **Chat any time.** It already knows your people. Share a photo, have replies read aloud, go incognito, or start from 13 guided conversations and personal conversation ideas.
 - **Memory you can read.** The You tab lists what seems to help, what matters to you, what gets to you and threads still open. Edit or delete any line.
-- **People.** A page for everyone who matters, with shared moments, relationship insights and birthday reminders.
+- **People.** A page for everyone who matters, with shared moments and relationship insights.
 - **Habit goals.** Who you want to be, a practice, a time, a finish line of 21, 42 or 64 days. No streaks.
 - **Moods and patterns.** A Feelings Wheel of more than 120 words, with causes, moods by month, a week in review and a three-month heatmap.
 - **Lines worth keeping.** Press and hold any line to keep it, and share it as a quote card.

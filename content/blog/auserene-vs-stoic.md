@@ -8,7 +8,7 @@ We make Auserene, so we're biased, and we've tried to earn your trust anyway. Ev
 - **Your meditation is written from your own day.** Stoic's is a library, the same for everyone.
 - **You talk instead of filling in a form.** Leave fragments during the day, talk for ten minutes at night, and the conversation becomes the entry.
 - **You can read everything Auserene remembers about you, and fix it.** Stoic doesn't state whether you can see or edit what its AI keeps.
-- **The people in your life get their own pages**, with shared moments, birthday reminders and insights into how things are going with each of them.
+- **The people in your life get their own pages**, with shared moments and insights into how things are going with each of them.
 - **Habit goals with a finish line, not a streak.** 21, 42 or 64 days, and a missed day is never red.
 - **One clear price.** $11.99 a month or $105.99 a year, everything included.
 
@@ -45,7 +45,7 @@ That's the difference. Stoic gives you a morning prompt, an evening prompt, a me
 | Meditation | A guided meditation written from your day (5, 15 or 25 minutes), 8 journeys, 11 ambient sounds | Guided and unguided sessions with background sounds and chimes; 20+ breathing exercises |
 | AI | Evening conversation, chat any time that knows your people, 13 guided conversations | Premium AI tier with 10 mentors (Marcus, Seneca, Maya and others), Dig Deeper, pattern analysis, AI notifications; some on-device AI on iOS 26 |
 | AI memory | Every memory listed in plain sentences you can edit or delete; knows who's who | Stores "limited vector data and anonymized user context"; viewing or editing it not stated |
-| People | A page for each person, with shared moments, birthday reminders and relationship insights | Not stated |
+| People | A page for each person, with shared moments and relationship insights | Not stated |
 | Goals and habits | Habit goals from an insight, 21, 42 or 64-day finish line, check in from your watch; no streaks | Habit and mood tracker, streaks and badges (can be turned off) |
 | Mood and patterns | 120+ word Feelings Wheel with causes, moods by month, week in review, 3-month heatmap | Mood check-in, Trends for mood, emotions, sleep, health and writing |
 | Guided content | 13 guided conversations, personal conversation ideas, 8 guided journeys | Daily prompts with a weekly theme, guided journals, templates, Sleep Better lessons |
@@ -67,7 +67,7 @@ Auserene is an AI journal for iPhone and iPad, with a companion app for Apple Wa
 - **A meditation from your day.** 5, 15 or 25 minutes, written from tonight's conversation, read with your name, with 11 ambient sounds to mix underneath. It plays offline once you've heard it.
 - **Chat any time.** A conversation that already knows your people and your context. Share a photo, have replies read aloud, or go incognito. Or start from 13 guided conversations (untangle a thought, settle your body, loosen a worry) and personal conversation ideas written from what you've talked about lately.
 - **Memory you can read.** The You tab lists what Auserene has learned: what seems to help, what matters to you, what gets to you, threads still open. Edit or delete any line.
-- **People.** A page for everyone who matters, with shared moments, relationship insights and birthday reminders.
+- **People.** A page for everyone who matters, with shared moments and relationship insights.
 - **Habit goals.** Start from who you want to be, or from an insight in the You tab. No streaks.
 - **Moods and patterns.** A Feelings Wheel of more than 120 words, with causes, moods by month, a week in review and a three-month heatmap.
 - **Lines worth keeping.** Press and hold any line to keep it, and share it as a quote card.

@@ -9,7 +9,7 @@ We make Auserene, so we're biased, and we've tried to earn your trust anyway. Ev
 - **Everything in Auserene feeds everything else.** A note at lunch becomes tonight's first question, tonight's entry, tonight's meditation, and a moment on your friend's page. Rosebud's diary, mood tracker, goal tracker and weekly report sit side by side.
 - **You can read everything it remembers, and fix it.** Rosebud doesn't state whether you can see or edit its memories.
 - **You get a meditation made from your own day.** Rosebud doesn't list meditation at all, and neither do Mindsera, Life Note, Reflection or Day One.
-- **The people in your life get their own pages**, with shared moments, birthday reminders and insights into how things are going with each of them.
+- **The people in your life get their own pages**, with shared moments and insights into how things are going with each of them.
 - **Insights become habits.** Turn a line from the You tab into a habit goal and check in from your phone or your Apple Watch. No streaks.
 - **There's still a free plan, with no time limit.** And Premium costs $11.99 a month or $105.99 a year, against Rosebud Bloom at $12.99 or $107.99, as of November 19, 2026.
 
@@ -39,7 +39,7 @@ If you came to Rosebud for the weekly report and the feeling of being remembered
 
 **9:45 p.m.** You make tonight's meditation. Five minutes, a Tibetan bowl underneath, your name said the way you say it, and the part about not taking things personally is about Maya, not a script recorded for millions of people.
 
-**The next morning.** The You tab has a new line under what gets to you, something like "feeling like the one who always reaches out." Keep it, edit it or delete it. Maya's page holds the moment, and over the weeks it builds insights into how things are between you. Her birthday reminder is already set.
+**The next morning.** The You tab has a new line under what gets to you, something like "feeling like the one who always reaches out." Keep it, edit it or delete it. Maya's page holds the moment, and over the weeks it builds insights into how things are between you.
 
 **Sunday.** Week in review looks back on all seven days. If "a short text instead of waiting" keeps turning up under what seems to help, you turn that insight into a habit goal: who you want to be, the practice, a time, a finish line of 21 days. You check in with a tap on your phone or your watch. A missed day never turns red.
 
@@ -75,7 +75,7 @@ Read this section knowing we wrote it. Auserene is an AI journal for iPhone and 
 - **A meditation from your day.** 5, 15 or 25 minutes, written from tonight's conversation, read with your name, with 11 ambient sounds to mix underneath. It plays offline once you've heard it.
 - **Chat any time.** A conversation that already knows your people and your context. Share a photo, have replies read aloud, or go incognito. When you don't know where to start, 13 guided conversations (untangle a thought, settle your body, loosen a worry, a kinder voice, three good things) and personal conversation ideas written from what you've talked about lately.
 - **Memory you can read.** The You tab lists what Auserene has learned: what seems to help, what matters to you, what gets to you, threads still open. Edit or delete any line.
-- **People.** A page for everyone who matters, filled with the moments you share and insights built from what you've said about them, plus birthday reminders.
+- **People.** A page for everyone who matters, filled with the moments you share and insights built from what you've said about them.
 - **Habit goals.** Start from who you want to be, or from an insight in the You tab. A 21, 42 or 64-day finish line and no streaks to break.
 - **Moods and patterns.** A Feelings Wheel of more than 120 words and what caused each feeling, moods month by month, a week in review, and a heatmap of your last three months.
 - **Lines worth keeping.** Press and hold any line to keep it, and share it as a quote card.

@@ -7,7 +7,7 @@ We make Auserene, so we're biased, and we've tried to earn your trust anyway. Ev
 - **Everything in Auserene feeds everything else.** A note at lunch becomes tonight's first question, tonight's entry, tonight's meditation, and a moment on a colleague's page. Mindsera's editor, Minds, frameworks, insights and habit tracker sit side by side.
 - **Insight turns into something you do.** Any line in the You tab can become a habit goal you check in on from your phone or your watch. Mindsera's insights stay charts and summaries.
 - **You get a meditation made from your own day.** Mindsera doesn't list meditation or breathing at all.
-- **The people in your life get their own pages**, with shared moments, birthday reminders and insights into how things are going with each of them. In Mindsera, relationships are one category in a memory profile.
+- **The people in your life get their own pages**, with shared moments and insights into how things are going with each of them. In Mindsera, relationships are one category in a memory profile.
 - **You don't have to sit down and write.** Leave fragments all day, talk for ten minutes at night, and the entry writes itself.
 - **No ads, no ad trackers.** Mindsera's privacy policy says it uses advertising and attribution tools, with consent.
 - **The free plan is a real plan,** not one-time samples of the AI. And Premium costs $11.99 a month or $105.99 a year, against Mindsera Genius at $14.99 or $129, as of November 19, 2026.
@@ -44,7 +44,7 @@ That's the difference. Mindsera hands you sharp tools for analyzing an entry you
 | How you journal | Quick notes all day (text, photo, voice, scanned page, mood), then an evening conversation that writes the entry; chat any time | Write, speak or scan a page; Go Deeper prompts; morning and evening rituals; 52+ frameworks |
 | Meditation | A guided meditation written from your day (5, 15 or 25 minutes), 8 guided journeys, 11 ambient sounds, offline playback | Not stated |
 | AI memory | Every memory listed in plain sentences you can edit or delete; knows who's who | Memory Profile on Genius; you can view, edit and delete it |
-| People | A page for each person: shared moments, birthday reminders, relationship insights | Relationships are one category in the Memory Profile |
+| People | A page for each person: shared moments, relationship insights | Relationships are one category in the Memory Profile |
 | Goals and habits | Habit goals from an insight, 21, 42 or 64-day finish line, check in from your watch; no streaks | Habit tracker with streaks (streaks can be hidden) |
 | Mood and patterns | Slider plus a 120+ word Feelings Wheel with causes, moods by month, what seems to help, week in review, 3-month heatmap | Emotion analysis (Plutchik's model), Emotional Waves, recurring topics, Big Five personality |
 | Guided content | 13 guided conversations, personal conversation ideas from what you've talked about lately, 8 guided journeys | 52+ frameworks, custom frameworks, morning and evening rituals |
@@ -66,7 +66,7 @@ Auserene is an AI journal for iPhone and iPad, with a companion app for Apple Wa
 - **A meditation from your day.** 5, 15 or 25 minutes, written from tonight's conversation, read with your name, with 11 ambient sounds to mix underneath. It plays offline once you've heard it.
 - **Chat any time.** A conversation that already knows your people and your context. Share a photo, have replies read aloud, or go incognito. When you want structure, 13 guided conversations (untangle a thought, loosen a worry, a kinder voice, think it through) and personal conversation ideas written from what you've talked about lately.
 - **Insight you can read.** The You tab lists what Auserene has learned: what seems to help, what matters to you, what gets to you, threads still open. Edit or delete any line.
-- **People.** A page for everyone who matters, filled with the moments you share and insights built from what you've said about them, plus birthday reminders.
+- **People.** A page for everyone who matters, filled with the moments you share and insights built from what you've said about them.
 - **Habit goals.** Start from who you want to be, or from an insight in the You tab. No streaks to break.
 - **Moods and patterns.** A Feelings Wheel of more than 120 words and what caused each feeling, moods month by month, a week in review, and a heatmap of your last three months.
 - **Lines worth keeping.** Press and hold any line to keep it, and share it as a quote card.

@@ -7,7 +7,7 @@ We make Auserene, so we're biased, and we've tried to earn your trust anyway. Ev
 - **Everything in Auserene feeds everything else.** A note at lunch becomes tonight's first question, tonight's entry, tonight's meditation, and a moment on your sister's page. Rosebud's diary, mood tracker, goal tracker and weekly report sit side by side.
 - **You get a meditation made from your own day.** Rosebud doesn't list meditation at all.
 - **You can read everything Auserene remembers about you, and fix it.** Rosebud doesn't state whether you can see or edit its memories.
-- **The people in your life get their own pages**, with shared moments, birthday reminders and insights into how things are going with each of them.
+- **The people in your life get their own pages**, with shared moments and insights into how things are going with each of them.
 - **It's on your wrist.** The Apple Watch app breathes with you, logs a mood, checks in on habits and takes a quick note.
 - **There's still a free plan.** Rosebud retired its free plan on September 30, 2026.
 - **It costs $11.99 a month or $105.99 a year,** against Rosebud Bloom at $12.99 or $107.99, as of November 19, 2026.
@@ -26,7 +26,7 @@ A feature list can't show this part, so here's an ordinary Tuesday.
 
 **9:45 p.m.** You make tonight's meditation. Fifteen minutes, rain underneath, your name said the way you say it, and the part about putting something down is about that call, not a script recorded for millions of people.
 
-**The next morning.** The You tab has a new line under what gets to you, something like "calls that reopen old arguments with your sister." Keep it, edit it or delete it. Your sister's page holds the moment, and over the weeks it builds insights into how things are between you. If you added her birthday, the reminder is already set.
+**The next morning.** The You tab has a new line under what gets to you, something like "calls that reopen old arguments with your sister." Keep it, edit it or delete it. Your sister's page holds the moment, and over the weeks it builds insights into how things are between you.
 
 **Sunday.** Week in review looks back on all seven days. If "a walk after hard calls" keeps turning up under what seems to help, you turn that insight into a habit goal: who you want to be, the practice, a time, a finish line of 21 days. You check in with a tap on your phone or your watch. A missed day never turns red.
 
@@ -42,7 +42,7 @@ That's the difference. Rosebud has a diary, a mood tracker, a goal tracker and a
 | How you journal | Quick notes all day (text, photo, voice, scanned page, mood), then an evening conversation that writes the entry; chat any time | Daily diary with follow-up questions, morning intention, evening reflection, guided and custom journals |
 | Meditation | A guided meditation written from your day (5, 15 or 25 minutes), 8 guided journeys, 11 ambient sounds, offline playback | Not stated |
 | AI memory | Every memory listed in plain sentences you can edit or delete; knows who's who | Long-term memory for Bloom subscribers; viewing or editing memories not stated |
-| People | A page for each person: shared moments, birthday reminders, relationship insights | "Cast of Characters" in the weekly report |
+| People | A page for each person: shared moments, relationship insights | "Cast of Characters" in the weekly report |
 | Goals and habits | Habit goals from an insight, 21, 42 or 64-day finish line, check in from your watch; no streaks | Smart Goal Tracker; streaks |
 | Mood and patterns | Slider plus a 120+ word Feelings Wheel with causes, moods by month, what seems to help, week in review, 3-month heatmap | Smart Mood Tracker, pattern recognition, weekly report |
 | Guided content | 13 guided conversations, plus personal conversation ideas written from what you've talked about lately | Guided journals including CBT, ACT and IFS; custom journals |
@@ -63,7 +63,7 @@ Auserene is an AI journal for iPhone and iPad, with a companion app for Apple Wa
 - **A meditation from your day.** 5, 15 or 25 minutes, written from tonight's conversation, read with your name, with 11 ambient sounds to mix underneath. It plays offline once you've heard it.
 - **Chat any time.** A conversation that already knows your people and your context. Share a photo, have replies read aloud, or go incognito. When you don't know where to start, 13 guided conversations (untangle a thought, settle your body, loosen a worry, think it through) and personal conversation ideas written from what you've talked about lately.
 - **Memory you can read.** The You tab lists what Auserene has learned: what seems to help, what matters to you, what gets to you, threads still open. Edit or delete any line.
-- **People.** A page for everyone who matters, filled with the moments you share and insights built from what you've said about them, plus birthday reminders.
+- **People.** A page for everyone who matters, filled with the moments you share and insights built from what you've said about them.
 - **Habit goals.** Start from who you want to be, or from an insight in the You tab. No streaks to break.
 - **Moods and patterns.** A Feelings Wheel of more than 120 words and what caused each feeling, moods month by month, a week in review, and a heatmap of your last three months.
 - **Lines worth keeping.** Press and hold any line to keep it, and share it as a quote card.

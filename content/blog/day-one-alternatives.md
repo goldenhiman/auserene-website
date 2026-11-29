@@ -8,7 +8,7 @@ Below are eight apps like Day One, compared on how you journal, what the AI does
 - **The AI is the practice, not a Gold add-on.** Day One moved all its AI into a $74.99-a-year Gold plan in March 2026. Auserene is built around the conversation.
 - **You can read and edit everything Auserene remembers.** Day One says Daily Chat memories can't be reviewed or deleted in its iPhone, iPad or Mac apps.
 - **You get a meditation made from your own day.** Day One lists no meditation, breathing or mood tracker.
-- **Your people get pages, and your patterns become habits.** Shared moments, birthday reminders, relationship insights, and habit goals with no streaks to break.
+- **Your people get pages, and your patterns become habits.** Shared moments, relationship insights and habit goals with no streaks to break.
 - **It's on your wrist.** The Apple Watch app breathes with you, logs a mood, checks in on habits and takes a quick note.
 
 Where Day One wins: more platforms (Android, Windows, Mac, web), end-to-end encryption, a deep photo and video archive, print books and export.
@@ -58,7 +58,7 @@ Auserene is an AI journal for iPhone and iPad, with a companion app for Apple Wa
 
 **9:45 p.m.** You make tonight's meditation. Fifteen minutes, a Tibetan bowl underneath, your name said the way you say it, and the part about letting the day settle is about the party, not a script recorded for everyone.
 
-**The next morning.** The You tab has a new line under what gets to you, something like "family plans that land on you to organize." Keep it, edit it or delete it. Your dad's page holds the moment, and if you added his birthday, the reminder is already set.
+**The next morning.** The You tab has a new line under what gets to you, something like "family plans that land on you to organize." Keep it, edit it or delete it. Your dad's page holds the moment.
 
 **Sunday.** Week in review looks back on all seven days. If "calling Dad when there's no plan to discuss" keeps turning up under what seems to help, you turn it into a habit goal: someone who stays close, a short call, Sunday at 6, a finish line of 21 days. You check in from your phone or your watch. A missed day never turns red.
 
@@ -71,7 +71,7 @@ What you get with Auserene:
 - **A meditation from your day.** 5, 15 or 25 minutes, written from tonight's conversation, read with your name, with 11 ambient sounds to mix underneath. It plays offline once you've heard it.
 - **Chat any time.** A conversation that already knows your people and your context. Share a photo, have replies read aloud, or go incognito. 13 guided conversations and personal conversation ideas when you don't know where to start.
 - **Memory you can read.** The You tab lists what Auserene has learned: what seems to help, what matters to you, what gets to you, threads still open. Edit or delete any line.
-- **People.** A page for everyone who matters, with shared moments, insights built from what you've said about them, and birthday reminders.
+- **People.** A page for everyone who matters, with shared moments and insights built from what you've said about them.
 - **Habit goals.** Start from who you want to be, or from an insight. A 21, 42 or 64-day finish line and no streaks.
 - **Moods and patterns.** A Feelings Wheel of more than 120 words and what caused each feeling, moods month by month, a week in review, and a heatmap of your last three months.
 - **Lines worth keeping.** Press and hold any line to keep it, and share it as a quote card.

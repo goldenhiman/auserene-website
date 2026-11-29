@@ -116,7 +116,7 @@ export default function RootLayout({
                     "Patterns and insights: moods over time, what helps, a weekly review",
                     "Relationship insights for the people in your life",
                     "Habit goals with 21, 42 or 64-day finish lines",
-                    "People pages with shared moments and birthday reminders",
+                    "People pages with shared moments",
                     "Home Screen widgets and Face ID lock",
                     "Runs on iPhone and iPad, with an Apple Watch companion app for breathing, habit goals, mood and quick notes",
                   ],

@@ -102,7 +102,7 @@ What you get:
 - **A meditation from your day.** 5, 15 or 25 minutes, with 11 ambient sounds, offline once you've heard it. Plus eight guided journeys for sleep, an anxious mind, focus and more.
 - **Chat any time.** It knows your people and your context. Share a photo, have replies read aloud, or go incognito. Thirteen guided conversations for when you need a way in.
 - **Memory you can read.** The You tab lists what seems to help, what matters to you, what gets to you and threads still open, in plain sentences you can edit or delete.
-- **People.** A page for each person, with shared moments, birthday reminders and relationship insights, so "my sister" always means the right one.
+- **People.** A page for each person, with shared moments and relationship insights, so "my sister" always means the right one.
 - **Habit goals.** Start from who you want to be or from an insight. A 21, 42 or 64-day finish line and no streaks.
 - **Moods and patterns.** A Feelings Wheel of more than 120 words, with causes, moods month by month, a week in review and a heatmap of your last three months.
 - **On your wrist and Home Screen.** The Apple Watch app, widgets, Face ID lock, gentle reminders and a look that follows the time of day.

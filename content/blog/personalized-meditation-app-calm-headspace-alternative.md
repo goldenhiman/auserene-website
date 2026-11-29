@@ -7,7 +7,7 @@ One of these apps is ours, so we're biased, and we've tried to be fair anyway. E
 - **The meditation is written from your day.** Not picked from a library recorded for everyone. If the day was about a deadline and an unanswered text, that's what tonight's session acknowledges before it guides you toward sleep.
 - **Your journal and your meditation are the same app.** The evening conversation becomes your entry, and the meditation comes from it. Neither Calm nor Headspace lists a written journal.
 - **It remembers you, and you can read what it remembers.** The You tab lists what seems to help, what matters to you and what gets to you. Edit or delete any line.
-- **The people in your life get their own pages**, with shared moments, birthday reminders and insights, so tonight's meditation can know who "my dad" is.
+- **The people in your life get their own pages**, with shared moments and insights, so tonight's meditation can know who "my dad" is.
 - **Habits come from what helps.** If a walk before bed keeps showing up, turn it into a habit goal and check in from your Apple Watch. No streaks.
 - **Breathing goes with you.** Haptic breathing on Apple Watch keeps going with your wrist down, and breathing sessions keep running on the Lock Screen.
 - **One subscription instead of two.** If you pay for a journal and a meditation app, Auserene can replace both for $11.99 a month or $105.99 a year, and its free plan has no time limit.
@@ -26,7 +26,7 @@ A library can't show you this part, so here's an ordinary Tuesday for someone wh
 
 **10:30 p.m.** You make tonight's meditation. Twenty-five minutes, rain underneath, your name said the way you say it, and the part about setting the worry down for the night is about your dad's surgery, not a script recorded for millions of people. Once you've heard it, it plays offline. On other nights you play a session from the sleep journey instead.
 
-**The next morning.** The You tab has a new line under what gets to you, something like "waiting for news about people you love." Keep it, edit it or delete it. Your dad's page holds the moment, and if you added his birthday, the reminder is already set.
+**The next morning.** The You tab has a new line under what gets to you, something like "waiting for news about people you love." Keep it, edit it or delete it. Your dad's page holds the moment.
 
 **Sunday.** Week in review looks back on all seven days. If "phone out of the bedroom" keeps turning up under what seems to help, you turn that insight into a habit goal: who you want to be, the practice, a time, a finish line of 21 days. You check in with a tap on your phone or your watch. A missed day never turns red.
 
@@ -69,7 +69,7 @@ Prices are US list prices from each company's own pages or App Store listing on 
 | Breathing | Haptic Breathe on Apple Watch; sessions keep running on the Lock Screen | Breathe Bubble, Panic SOS | Not stated |
 | Journal | Quick notes and an evening conversation that becomes the entry | Not stated | Ebb chat; no written journal stated |
 | Memory | A You tab you can read, edit and delete | Not stated | Ebb remembers past chats |
-| People | A page for each person, birthday reminders, relationship insights | Not stated | Not stated |
+| People | A page for each person, relationship insights | Not stated | Not stated |
 | Habits and mood | Habit goals from insights, no streaks; Feelings Wheel, moods by month, week in review | Sleep Check-In | Progress tracking |
 | Platforms | iPhone, iPad, Apple Watch (companion); Android and web in the works | iOS, Android, web, Apple TV, Apple Watch, Wear OS | iPhone, iPad, Android, Apple Watch |
 | Free plan | Yes, with no time limit | Some programs "free forever" | 14-day free trial |
@@ -86,7 +86,7 @@ Auserene is an AI journal for iPhone and iPad with meditation built in, plus a c
 - **The evening conversation.** Auserene reads your day and asks about the parts that seem to matter. The conversation becomes your entry.
 - **Chat any time.** It already knows your people and your context. Have replies read aloud, or go incognito. Thirteen guided conversations include settle your body, loosen a worry, a kinder voice and three good things.
 - **Memory you can read.** The You tab lists what Auserene has learned: what seems to help, what matters to you, what gets to you, threads still open. Edit or delete any line.
-- **People.** A page for everyone who matters, with shared moments, birthday reminders and insights built from what you've said.
+- **People.** A page for everyone who matters, with shared moments and insights built from what you've said.
 - **Habit goals.** Start from who you want to be, or from an insight in the You tab. No streaks to break.
 - **Moods and patterns.** A Feelings Wheel of more than 120 words and what caused each feeling, moods month by month, a week in review, and a heatmap of your last three months.
 - **On your wrist and Home Screen.** Mood with the Digital Crown, habit check-ins and quick notes on the watch, widgets for a quick note or the day's quote, Face ID lock, gentle reminders, and a look that follows the time of day.

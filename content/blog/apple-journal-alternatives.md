@@ -81,7 +81,7 @@ What you get with Auserene:
 - **A meditation from your day.** 5, 15 or 25 minutes, read with your name, with 11 ambient sounds underneath. It plays offline once you've heard it.
 - **Chat any time.** It already knows your people and your context. Share a photo, have replies read aloud, or go incognito. 13 guided conversations and personal conversation ideas when you don't know where to start.
 - **Memory you can read.** The You tab lists what seems to help, what matters to you, what gets to you and threads still open. Edit or delete any line.
-- **People.** A page for everyone who matters, with shared moments, insights and birthday reminders.
+- **People.** A page for everyone who matters, with shared moments and insights.
 - **Habit goals.** From who you want to be, or from an insight. No streaks to break.
 - **Moods and patterns.** A Feelings Wheel of more than 120 words, with causes, moods by month, a week in review and a three-month heatmap.
 - **Everywhere you are.** The Apple Watch app, widgets, Face ID lock, gentle reminders, and eight guided journeys for sleep, an anxious mind, focus and more.

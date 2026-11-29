@@ -45,7 +45,7 @@ If you wish to continue an old chat, it carries a summary into a fresh one, so n
 - Guided conversations: 13 of them for the moments you need a way in (untangle a thought, settle your body, loosen a worry, a kinder voice, three good things, think it through, put something down), plus conversation ideas written from what you've talked about lately.
 - Meditation library: 8 guided journeys a few minutes a day (sleep, an anxious mind, focus, pressure, self-kindness, noticing the good and more), 11 ambient sounds under the voice, and audio that plays offline once you've heard it.
 - Habit goals: start with who you want to be, pick a practice, a time and a finish line of 21, 42 or 64 days, and tap a dot when you show up. Missed days are never marked red. Auserene brings the goal up in chat when it fits, never as a nag.
-- People in your life: a page for everyone who matters, with shared moments and birthday reminders. Auserene remembers who's who, so "my sister" always means the right person.
+- People in your life: a page for everyone who matters, with shared moments. Auserene remembers who's who, so "my sister" always means the right person.
 - See yourself more clearly: the You tab shows what seems to help, what matters to you, what gets to you, and threads still open, with a heatmap of your last three months. Turn an insight into a goal.
 - Photos, not just words: keep a photo with a note as a memory, or share one in a chat and talk it through.
 - Lines worth keeping: press and hold a line that lands to keep it, and share it as a quote card.
