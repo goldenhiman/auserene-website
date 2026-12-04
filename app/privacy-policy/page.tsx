@@ -17,7 +17,7 @@ export default function PrivacyPolicy() {
     <PolicyShell>
         <h1>Privacy Policy</h1>
         <p className="policy-meta">
-          Last updated: 26 November 2026 &middot; Effective: 26 November 2026
+          Last updated: 4 December 2026 &middot; Effective: 4 December 2026
         </p>
 
         <h2>Who we are</h2>
@@ -67,8 +67,9 @@ export default function PrivacyPolicy() {
           <li>
             To generate, transcribe, and voice your sessions, we send the{" "}
             <strong>minimum necessary</strong> data to a small set of AI
-            providers who are{" "}
-            <strong>contractually prohibited from training on your content.</strong>{" "}
+            providers whose terms{" "}
+            <strong>do not allow training on your content</strong>, with one
+            narrow exception for our voice provider, described below.{" "}
             Your raw journal entries reach only our language and embedding
             providers &mdash; never our voice or image providers.
           </li>
@@ -311,8 +312,8 @@ export default function PrivacyPolicy() {
           We do <strong>not</strong> sell your personal information. We do{" "}
           <strong>not</strong> share it for cross-context behavioral advertising.
           We do <strong>not</strong> use your content to train our own models, and
-          our AI providers are contractually prohibited from training on it (see
-          below).
+          our AI providers&rsquo; terms do not allow training on it, with one
+          narrow exception for our voice provider (see below).
         </p>
 
         <h3>Our legal bases</h3>
@@ -377,8 +378,8 @@ export default function PrivacyPolicy() {
           </li>
           <li>
             It reaches only the AI providers named below, only to the extent
-            needed to generate a response, and under terms that prohibit training
-            on it.
+            needed to generate a response, and under the training and retention
+            terms described there.
           </li>
         </ul>
 
@@ -482,7 +483,16 @@ export default function PrivacyPolicy() {
             audio.{" "}
             <strong>
               It never receives your raw journal text or conversations.
-            </strong>
+            </strong>{" "}
+            The script is written by our language model and can reflect how your
+            day felt. It can include your name, in a greeting or a
+            closing line, and Inworld also voices your name when you choose how
+            it is pronounced. We don&rsquo;t send your email address or account
+            ID. This provider is not currently used under zero-data-retention
+            terms: Inworld may keep the script and the audio under its own
+            policies, and it does not publish a fixed period for this. Its terms
+            say it does not train its generally available models on this
+            content, except feedback and content flagged for a safety review.
           </li>
         </ul>
         <p>
@@ -666,7 +676,9 @@ export default function PrivacyPolicy() {
           <li>
             <strong>AI providers</strong> delete the content we send them on their
             own schedules: immediately, for the zero-data-retention providers named
-            above, and within approximately 30 days or sooner for the others.
+            above, and under their own policies for Together AI (the art scene)
+            and Inworld AI (the meditation script and its audio), which may keep
+            it longer.
           </li>
         </ul>
 

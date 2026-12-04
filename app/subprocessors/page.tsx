@@ -14,7 +14,7 @@ export default function Subprocessors() {
   return (
     <PolicyShell>
         <h1>Subprocessors</h1>
-        <p className="policy-meta">Last updated: 26 November 2026</p>
+        <p className="policy-meta">Last updated: 4 December 2026</p>
 
         <p>
           This page lists the third-party companies (&ldquo;subprocessors&rdquo;)
@@ -147,7 +147,10 @@ export default function Subprocessors() {
           audio.{" "}
           <strong>
             They never receive your raw journal text or conversations.
-          </strong>
+          </strong>{" "}
+          The script can reflect how your day felt and can include your
+          name. Inworld AI is not currently used under zero-data-retention terms
+          and may keep the script and the audio under its own policies.
         </p>
         <div className="policy-table-wrap">
           <table>
@@ -163,8 +166,8 @@ export default function Subprocessors() {
                 <td>
                   <strong>Inworld AI</strong>
                 </td>
-                <td>Voices generated meditation scripts</td>
-                <td>Short generated script text only</td>
+                <td>Voices generated meditation scripts and your name</td>
+                <td>Short generated script text, your name and its pronunciation</td>
               </tr>
             </tbody>
           </table>
