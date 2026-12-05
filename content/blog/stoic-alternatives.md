@@ -61,7 +61,7 @@ Auserene is an AI journal for iPhone and iPad, with a companion Apple Watch app.
 
 **6:20 p.m.** Walking home, you start Breathe on your Apple Watch. The haptic taps keep going with your wrist down and the screen off.
 
-**9:30 p.m.** The evening conversation opens on Priya, because that's what you wrote twice today. Auserene knows who she is from earlier weeks and asks what you'd want her to know before Friday. Ten minutes of talking later, the conversation is your journal entry.
+**9:30 p.m.** The evening conversation opens on Priya, because that's what you wrote twice today. Auserene knows who she is from earlier weeks and asks what you'd want her to know before Friday. Ten minutes of talking later, the conversation is a summary of your day.
 
 **9:45 p.m.** You make tonight's meditation. Five minutes, a Tibetan bowl underneath, your name said the way you say it, and the part about holding on lightly is about Priya, not a script recorded for anyone.
 
@@ -74,7 +74,7 @@ Stoic's reflections ask everyone the same questions. Auserene's evening starts f
 #### What you get with Auserene
 
 - **Notes your way.** Type a line, snap a photo, record a voice note up to 10 minutes in any of over 100 languages, or scan a handwritten page into text on your phone. "Help me write" offers three ways to start.
-- **The evening conversation.** Auserene reads your day, asks about the parts that seem to matter, and the conversation becomes your entry.
+- **The evening conversation.** Auserene reads your day, asks about the parts that seem to matter, and the conversation becomes a summary of your day.
 - **A meditation from your day.** 5, 15 or 25 minutes, written from tonight's conversation, read with your name, with 11 ambient sounds underneath. Offline once you've heard it, and breathing keeps running on the Lock Screen.
 - **Chat any time.** It already knows your people. Share a photo, have replies read aloud, go incognito, or start from 13 guided conversations and personal conversation ideas.
 - **Memory you can read.** The You tab lists what seems to help, what matters to you, what gets to you and threads still open. Edit or delete any line.

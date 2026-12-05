@@ -4,7 +4,7 @@ We make Auserene, so we're biased, and we've tried to earn your trust anyway. Ev
 
 ## Apple Journal vs Auserene in 30 seconds
 
-- **Auserene talks back.** You leave notes through the day, and in the evening it asks about the parts that matter, then writes the entry from your answers. Apple Journal suggests moments and prompts, and the writing is up to you.
+- **Auserene talks back.** You leave notes through the day, and in the evening it asks about the parts that matter, then writes a summary of the day from your answers. Apple Journal suggests moments and prompts, and the writing is up to you.
 - **It remembers you, and shows you what it remembers.** The You tab lists what Auserene has learned in plain sentences you can edit or delete. Apple's Journal guide doesn't describe any memory across entries.
 - **You get a meditation made from your own day.** Apple Journal has no meditation, breathing or guided audio.
 - **The people in your life get their own pages**, with shared moments and insights into how things are going with each of them.
@@ -22,7 +22,7 @@ Apple Journal is good at noticing your day. Here's what Auserene does with it, o
 
 **4:15 p.m.** A meeting runs over and your chest gets tight. You start Breathe on your Apple Watch, two minutes of haptic breathing with your wrist down, then log how you feel with the Digital Crown.
 
-**9:30 p.m.** The evening conversation opens on lunch, because that's where your mood went up. It asks what it was about seeing Dev that felt so good, and what got in the way all year. Ten minutes of talking later, the conversation is your journal entry. You never faced a blank page.
+**9:30 p.m.** The evening conversation opens on lunch, because that's where your mood went up. It asks what it was about seeing Dev that felt so good, and what got in the way all year. Ten minutes of talking later, the conversation is a summary of your day. You never faced a blank page.
 
 **9:45 p.m.** You make tonight's meditation. Fifteen minutes, ocean waves underneath, your name said the way you say it, and the part about noticing the good is about lunch with Dev, not a script recorded for millions of people.
 
@@ -39,7 +39,7 @@ That's the difference. Apple Journal would have suggested the lunch photo as a m
 | | Auserene | Apple Journal |
 |---|---|---|
 | Best for | One journal where notes, conversation, meditation, memory, people and goals all connect | Free, private journaling with photos, places and moments from your day |
-| How you journal | Quick notes all day (text, photo, voice, scanned page, mood), then an evening conversation that writes the entry; chat any time | Write an entry, often starting from a suggested moment or prompt |
+| How you journal | Quick notes all day (text, photo, voice, scanned page, mood), then an evening conversation that becomes a summary of the day; chat any time | Write an entry, often starting from a suggested moment or prompt |
 | AI | A conversation that asks follow-up questions, 13 guided conversations, "Help me write" starting lines | On-device Journaling Suggestions; Writing Prompts with Apple Intelligence on iOS 27 (iPhone 15 Pro or later) |
 | Meditation | A guided meditation written from your day (5, 15 or 25 minutes), 8 guided journeys, 11 ambient sounds, offline playback | None |
 | Memory across entries | Every memory listed in plain sentences you can edit or delete; knows who's who | Not stated in Apple's guide |
@@ -60,7 +60,7 @@ That's the difference. Apple Journal would have suggested the lunch photo as a m
 Auserene is an AI journal for iPhone and iPad, with a companion app for Apple Watch. Here's what's inside, and what each part hands to the others.
 
 - **Notes your way.** Type a line, snap a photo, record a voice note up to 10 minutes in any of over 100 languages, or scan a handwritten page into text on your phone. Stuck? "Help me write" offers three ways to start. Everything you leave is what the evening conversation reads.
-- **The evening conversation.** Auserene reads your day and asks about the parts that seem to matter. The conversation becomes your entry.
+- **The evening conversation.** Auserene reads your day and asks about the parts that seem to matter. The conversation becomes a summary of your day.
 - **A meditation from your day.** 5, 15 or 25 minutes, written from tonight's conversation, read with your name, with 11 ambient sounds to mix underneath. It plays offline once you've heard it.
 - **Chat any time.** A conversation that already knows your people and your context. Share a photo, have replies read aloud, or go incognito. When you don't know where to start, 13 guided conversations (untangle a thought, settle your body, three good things, think it through) and personal conversation ideas written from what you've talked about lately.
 - **Memory you can read.** The You tab lists what Auserene has learned: what seems to help, what matters to you, what gets to you, threads still open. Edit or delete any line.
@@ -174,7 +174,7 @@ For the wider field, see our [Apple Journal alternatives](/blog/apple-journal-al
 
 ### Is Auserene better than Apple Journal?
 
-If you want a journal that does more than hold your writing, yes. Auserene connects quick notes, an evening conversation that writes the entry, a meditation made from your day, memory you can read and edit, people and habit goals, and it has a free plan. Apple Journal is the better pick if you want it free, end-to-end encrypted and on the Mac.
+If you want a journal that does more than hold your writing, yes. Auserene connects quick notes, an evening conversation that becomes a summary of the day, a meditation made from your day, memory you can read and edit, people and habit goals, and it has a free plan. Apple Journal is the better pick if you want it free, end-to-end encrypted and on the Mac.
 
 ### Does Apple Journal have an AI chat?
 

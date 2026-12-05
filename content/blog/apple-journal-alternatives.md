@@ -4,7 +4,7 @@ We make Auserene, so we're biased, and we've tried to earn your trust anyway. Ev
 
 ## The short answer
 
-- **Auserene talks back and connects everything.** Quick notes in the day, an evening conversation that writes the entry, a meditation made from it, memory you can read, a page for each person, and habit goals. Apple Journal suggests moments and prompts, and the writing is up to you.
+- **Auserene talks back and connects everything.** Quick notes in the day, an evening conversation that becomes a summary of the day, a meditation made from it, memory you can read, a page for each person, and habit goals. Apple Journal suggests moments and prompts, and the writing is up to you.
 - **It remembers you, and shows you what it remembers.** Every line Auserene has learned sits on the You tab, where you can edit or delete it. Apple's Journal guide doesn't describe any memory across entries.
 - **It has meditation built in.** A guided meditation written from your own day, plus eight guided journeys. Apple Journal has none.
 - **It's on your wrist.** The Apple Watch app breathes with you, logs a mood, checks in on habits and takes a quick note.
@@ -42,7 +42,7 @@ What we didn't find in Apple's Journal guide is a chat, a summary of your entrie
 
 | App | Best for | AI and memory | Mood and meditation | Platforms | Free plan | Price (US) | Privacy |
 |---|---|---|---|---|---|---|---|
-| Auserene (ours) | One journal where notes, conversation, meditation, memory, people and goals connect | Evening conversation that writes the entry, chat any time; memory you can read, edit and delete (Premium) | Mood slider and 120+ word Feelings Wheel; a meditation written from your day, 8 journeys, 11 sounds | iPhone, iPad, Apple Watch (companion); Android and web in the works | Yes, with notes, mood, habits, people, journeys | $11.99/mo or $105.99/yr; 7 days free | AES-256 at rest with a key unique to you, TLS in transit; AI that reads your words under zero data retention, barred from training; not end-to-end |
+| Auserene (ours) | One journal where notes, conversation, meditation, memory, people and goals connect | Evening conversation that becomes a summary of the day, chat any time; memory you can read, edit and delete (Premium) | Mood slider and 120+ word Feelings Wheel; a meditation written from your day, 8 journeys, 11 sounds | iPhone, iPad, Apple Watch (companion); Android and web in the works | Yes, with notes, mood, habits, people, journeys | $11.99/mo or $105.99/yr; 7 days free | AES-256 at rest with a key unique to you, TLS in transit; AI that reads your words under zero data retention, barred from training; not end-to-end |
 | Apple Journal (for reference) | Free, private journaling on Apple devices | On-device suggestions; Writing Prompts with Apple Intelligence on iOS 27; no chat or memory | State of mind to Health; no meditation | iPhone, iPad, Mac | Free | Free | End-to-end encrypted in iCloud |
 | Day One | A long archive with optional AI | Gold: Daily Chat with memories (can't review them in its Apple apps), prompts, summaries | Not the focus; no meditation listed | iPhone, iPad, Mac, Watch, Android, Windows, web | Basic: unlimited entries, 1 device | Silver $49.99/yr, Gold $74.99/yr | End-to-end encryption; Daily Chat content goes to an AI provider |
 | Rosebud | Guided, therapy-informed AI journaling | Chat-style journaling, memory, weekly insights | Smart Mood Tracker; no meditation listed | iPhone, iPad, Android, web | Retired Sept 30, 2026 | $12.99/mo or $107.99/yr; Thrive tiers up to $59.99 | Encrypted in transit and at rest |
@@ -64,7 +64,7 @@ Auserene is an AI journal for iPhone and iPad, with a companion app for Apple Wa
 
 **3:30 p.m.** A tense afternoon. You start Breathe on your Apple Watch, two minutes of haptic breathing with your wrist down, then log how you feel with the Digital Crown.
 
-**9:30 p.m.** The evening conversation opens on the run, because that's where your mood went up. It asks what changed in your head while your legs complained. Ten minutes later, the conversation is your journal entry. No blank page.
+**9:30 p.m.** The evening conversation opens on the run, because that's where your mood went up. It asks what changed in your head while your legs complained. Ten minutes later, the conversation is a summary of your day. No blank page.
 
 **9:45 p.m.** You make tonight's meditation. Fifteen minutes, rain underneath, your name said the way you say it, and the part about noticing the good is about this morning's river, not a script recorded for millions of people.
 
@@ -77,7 +77,7 @@ Apple Journal would have suggested the run as a moment to write about. In Ausere
 What you get with Auserene:
 
 - **Notes your way.** Type a line, snap a photo, record a voice note up to 10 minutes in any of over 100 languages, or scan a handwritten page into text on your phone. "Help me write" offers three ways to start.
-- **The evening conversation.** Auserene reads your day, asks about the parts that seem to matter, and the conversation becomes your entry.
+- **The evening conversation.** Auserene reads your day, asks about the parts that seem to matter, and the conversation becomes a summary of your day.
 - **A meditation from your day.** 5, 15 or 25 minutes, read with your name, with 11 ambient sounds underneath. It plays offline once you've heard it.
 - **Chat any time.** It already knows your people and your context. Share a photo, have replies read aloud, or go incognito. 13 guided conversations and personal conversation ideas when you don't know where to start.
 - **Memory you can read.** The You tab lists what seems to help, what matters to you, what gets to you and threads still open. Edit or delete any line.
@@ -188,7 +188,7 @@ None of these apps is therapy, ours included. If you're struggling, please talk 
 
 ### What is the best alternative to Apple Journal?
 
-If you want one journal where everything connects, Auserene is the stronger pick. It connects quick notes, an evening conversation that writes the entry, a meditation made from your day, memory you can read and edit, people and habit goals, on iPhone, iPad and Apple Watch, with a free plan. For a long archive on every device, Day One. For a cheap AI coach on Android and the web, Reflection. For a private diary with a one-time price, Diarium.
+If you want one journal where everything connects, Auserene is the stronger pick. It connects quick notes, an evening conversation that becomes a summary of the day, a meditation made from your day, memory you can read and edit, people and habit goals, on iPhone, iPad and Apple Watch, with a free plan. For a long archive on every device, Day One. For a cheap AI coach on Android and the web, Reflection. For a private diary with a one-time price, Diarium.
 
 ### Does Apple Journal have AI?
 

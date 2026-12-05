@@ -22,7 +22,7 @@ Day One is great at keeping the moments of a life. Here's what Auserene does wit
 
 **5:55 p.m.** Walking to the car, you remember what she told you. You raise your wrist and leave a quick note on your Apple Watch: "Maya's moving to Lisbon in March."
 
-**9:30 p.m.** The evening conversation opens on lunch, because that's what you photographed and where your mood went up. Then it asks about Lisbon, and how it feels to have a friend move that far just as you found each other again. Ten minutes of talking later, the conversation is your journal entry. You never wrote a paragraph.
+**9:30 p.m.** The evening conversation opens on lunch, because that's what you photographed and where your mood went up. Then it asks about Lisbon, and how it feels to have a friend move that far just as you found each other again. Ten minutes of talking later, the conversation is a summary of your day. You never wrote a paragraph.
 
 **9:45 p.m.** You make tonight's meditation. Five minutes, ocean waves underneath, your name said the way you say it, and the part about holding on to what matters is about Maya, not a script recorded for millions of people.
 
@@ -39,7 +39,7 @@ That's the difference. Day One would have kept the photo, safely, for years. Aus
 | | Auserene | Day One |
 |---|---|---|
 | Best for | One journal where notes, conversation, meditation, memory, people and goals all connect | A lifelong archive of entries, photos and video, with AI as an option |
-| How you journal | Quick notes all day (text, photo, voice, scanned page, mood), then an evening conversation that writes the entry; chat any time | Write entries with rich text and media; Daily Chat on Gold turns a conversation into an entry |
+| How you journal | Quick notes all day (text, photo, voice, scanned page, mood), then an evening conversation that becomes a summary of the day; chat any time | Write entries with rich text and media; Daily Chat on Gold turns a conversation into an entry |
 | AI | Premium: evening and anytime conversations, 13 guided conversations, personal conversation ideas | Gold only: Daily Chat, Go Deeper prompts, entry highlights, title suggestions, image generation, summaries |
 | Meditation | A guided meditation written from your day (5, 15 or 25 minutes), 8 guided journeys, 11 ambient sounds, offline playback | Not listed |
 | AI memory | Every memory listed in plain sentences you can edit or delete; knows who's who | Daily Chat memories of routines, relationships and themes; can't be reviewed or deleted in the iPhone, iPad or Mac apps |
@@ -61,7 +61,7 @@ That's the difference. Day One would have kept the photo, safely, for years. Aus
 Auserene is an AI journal for iPhone and iPad, with a companion app for Apple Watch. Here's what's inside, and what each part hands to the others.
 
 - **Notes your way.** Type a line, snap a photo, record a voice note up to 10 minutes in any of over 100 languages, or scan a page from your paper journal into text on your phone. Stuck? "Help me write" offers three ways to start. Everything you leave is what the evening conversation reads.
-- **The evening conversation.** Auserene reads your day and asks about the parts that seem to matter. The conversation becomes your entry.
+- **The evening conversation.** Auserene reads your day and asks about the parts that seem to matter. The conversation becomes a summary of your day.
 - **A meditation from your day.** 5, 15 or 25 minutes, written from tonight's conversation, read with your name, with 11 ambient sounds to mix underneath. It plays offline once you've heard it.
 - **Chat any time.** A conversation that already knows your people and your context. Share a photo, have replies read aloud, or go incognito. When you don't know where to start, 13 guided conversations (untangle a thought, three good things, think it through, put something down) and personal conversation ideas written from what you've talked about lately.
 - **Memory you can read.** The You tab lists what Auserene has learned: what seems to help, what matters to you, what gets to you, threads still open. Edit or delete any line.

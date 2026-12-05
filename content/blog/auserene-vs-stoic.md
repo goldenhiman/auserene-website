@@ -24,7 +24,7 @@ Here's an ordinary Tuesday for someone who wants a morning and evening routine.
 
 **5:10 p.m.** The review went badly. You log the mood on your watch with the Digital Crown, then pick "disappointed" on the Feelings Wheel and tag work as the cause.
 
-**9:30 p.m.** The evening conversation opens on the review, because that's what you wrote and where your mood dropped. Auserene knows your manager from earlier weeks, so it asks whether this is the same feedback as last month. Ten minutes of talking later, the conversation is your journal entry. You never wrote a paragraph.
+**9:30 p.m.** The evening conversation opens on the review, because that's what you wrote and where your mood dropped. Auserene knows your manager from earlier weeks, so it asks whether this is the same feedback as last month. Ten minutes of talking later, the conversation is a summary of your day. You never wrote a paragraph.
 
 **9:45 p.m.** You make tonight's meditation. Fifteen minutes, ocean waves underneath, your name said the way you say it, and the part about setting the day down is about that review, not a script recorded for everyone.
 
@@ -41,7 +41,7 @@ That's the difference. Stoic gives you a morning prompt, an evening prompt, a me
 | | Auserene | Stoic |
 |---|---|---|
 | Best for | One journal where notes, conversation, meditation, memory, people and goals all connect | Structured morning and evening routines, a big content library, every device |
-| How you journal | Quick notes all day, then an evening conversation that writes the entry; chat any time | Mood check-in on launch, daily check-in or morning and evening reflections, blank pages, templates, guided journals |
+| How you journal | Quick notes all day, then an evening conversation that becomes a summary of the day; chat any time | Mood check-in on launch, daily check-in or morning and evening reflections, blank pages, templates, guided journals |
 | Meditation | A guided meditation written from your day (5, 15 or 25 minutes), 8 journeys, 11 ambient sounds | Guided and unguided sessions with background sounds and chimes; 20+ breathing exercises |
 | AI | Evening conversation, chat any time that knows your people, 13 guided conversations | Premium AI tier with 10 mentors (Marcus, Seneca, Maya and others), Dig Deeper, pattern analysis, AI notifications; some on-device AI on iOS 26 |
 | AI memory | Every memory listed in plain sentences you can edit or delete; knows who's who | Stores "limited vector data and anonymized user context"; viewing or editing it not stated |
@@ -63,7 +63,7 @@ That's the difference. Stoic gives you a morning prompt, an evening prompt, a me
 Auserene is an AI journal for iPhone and iPad, with a companion app for Apple Watch.
 
 - **Notes your way.** Type a line, snap a photo, record a voice note up to 10 minutes in any of over 100 languages, or scan a handwritten page into text on your phone. Stuck? "Help me write" offers three ways to start.
-- **The evening conversation.** Auserene reads your day and asks about the parts that seem to matter. The conversation becomes your entry.
+- **The evening conversation.** Auserene reads your day and asks about the parts that seem to matter. The conversation becomes a summary of your day.
 - **A meditation from your day.** 5, 15 or 25 minutes, written from tonight's conversation, read with your name, with 11 ambient sounds to mix underneath. It plays offline once you've heard it.
 - **Chat any time.** A conversation that already knows your people and your context. Share a photo, have replies read aloud, or go incognito. Or start from 13 guided conversations (untangle a thought, settle your body, loosen a worry) and personal conversation ideas written from what you've talked about lately.
 - **Memory you can read.** The You tab lists what Auserene has learned: what seems to help, what matters to you, what gets to you, threads still open. Edit or delete any line.

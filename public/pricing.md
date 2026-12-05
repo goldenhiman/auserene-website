@@ -20,7 +20,7 @@ Last updated: 2026-09-27
   - Evening conversations, and a chat any time of day
   - Memory across every note and chat
   - A meditation made from each day
-  - Journal entries written from your conversations
+  - A summary of your day, written from your conversation
   - Voice notes
   - Remembers the people you mention, on its own
 

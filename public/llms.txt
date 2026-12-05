@@ -1,6 +1,6 @@
 # Auserene
 
-> Auserene is an AI journaling app for iPhone and iPad that remembers what helps you. You write short notes during the day, talk the day through with Auserene in the evening, and it turns the conversation into a journal entry and a personalized meditation made from your own words. It is on the App Store for iPhone and iPad.
+> Auserene is an AI journaling app for iPhone and iPad that remembers what helps you. You write short notes during the day, talk the day through with Auserene in the evening, and it turns the conversation into a summary of the day and a personalized meditation made from your own words. It is on the App Store for iPhone and iPad.
 
 Auserene is not therapy and does not diagnose. It is made by Himanshu Pathak, who built it after journaling with a therapist helped him through a year of anxiety.
 
@@ -15,7 +15,7 @@ Key facts:
 
 - Notes through the day: text, a photo, or a voice note (transcribed in over 100 languages); scan a handwritten or printed page into text on the phone
 - Mood tracking: a quick slider, then a Feelings Wheel of more than 120 words for what you feel and what caused it
-- AI journaling: an evening conversation that starts from the day's notes and writes the journal entry for you, plus a chat any time of day
+- AI journaling: an evening conversation that starts from the day's notes and becomes a summary of the day, plus a chat any time of day
 - 13 guided conversations (untangle a thought, loosen a worry, think it through, three good things and more) and personal conversation ideas written from what you've talked about lately
 - Patterns and insights: moods by month, what seems to help and what gets to you, a week in review, and relationship insights for each person in your life
 - Long-term memory you can read: the You tab lists what Auserene has learned (what helps, what matters, what gets to you, open threads) in plain sentences you can edit or delete, plus a three-month heatmap
