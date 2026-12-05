@@ -62,7 +62,7 @@ export const STORY: Para[] = [
       { t: " isn’t a blank notebook. Throughout the day, you drop little notes into it: a thought after a meeting, a spike of anxiety, a small win, a passing memory. At night, instead of staring at an empty page, you sit down for a conversation. An AI that’s been quietly noticing your patterns all along takes everything you’ve shared and talks it through with you, asking gentle questions, connecting dots, and keeping your goals in mind." },
     ],
   },
-  { runs: [{ t: "From that conversation, it does the heavy lifting. It turns your day into a clear journal entry, pulls out the themes that keep recurring in your life, and can even create meditations and reflections shaped by how your mind actually works. Because it remembers your patterns and learns what tends to help you, you can talk to it anytime, and it will respond through that same lens: you at your best." }] },
+  { runs: [{ t: "From that conversation, it does the heavy lifting. It turns your day into a clear summary, pulls out the themes that keep recurring in your life, and can even create meditations and reflections shaped by how your mind actually works. Because it remembers your patterns and learns what tends to help you, you can talk to it anytime, and it will respond through that same lens: you at your best." }] },
   { runs: [{ t: "It doesn’t diagnose you, and it isn’t therapy. It’s the steady, patient guiding hand I wish I’d had on all those nights in between." }] },
   {
     runs: [

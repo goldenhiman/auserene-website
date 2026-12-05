@@ -104,7 +104,7 @@ export default function RootLayout({
                   operatingSystem: "iOS, iPadOS, watchOS",
                   // keep in step with the "Also in the app" list on app/page.tsx and public/llms.txt
                   featureList: [
-                    "AI journaling: an evening conversation that writes the journal entry from the day's notes",
+                    "AI journaling: an evening conversation, starting from the day's notes, that Auserene turns into a summary of the day",
                     "Chat any time of day with an AI that remembers the people and context",
                     "Long-term memory you can read, edit and delete",
                     "Personalized guided meditation written from your day (5, 15 or 25 minutes)",

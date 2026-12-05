@@ -22,7 +22,7 @@ export default function LetterPage() {
             description: DESCRIPTION,
             url: `${SITE_URL}/letter`,
             mainEntityOfPage: `${SITE_URL}/letter`,
-            image: `${SITE_URL}/og-image.jpg`,
+            image: `${SITE_URL}/og-image-2.jpg`,
             // dateModified follows /letter's lastModified in app/sitemap.ts
             datePublished: "2026-06-16",
             dateModified: "2026-10-04",

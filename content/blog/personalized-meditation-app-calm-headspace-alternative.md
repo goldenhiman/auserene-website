@@ -5,7 +5,7 @@ One of these apps is ours, so we're biased, and we've tried to be fair anyway. E
 ## The short answer
 
 - **The meditation is written from your day.** Not picked from a library recorded for everyone. If the day was about a deadline and an unanswered text, that's what tonight's session acknowledges before it guides you toward sleep.
-- **Your journal and your meditation are the same app.** The evening conversation becomes your entry, and the meditation comes from it. Neither Calm nor Headspace lists a written journal.
+- **Your journal and your meditation are the same app.** The evening conversation becomes a summary of your day, and the meditation comes from it. Neither Calm nor Headspace lists a written journal.
 - **It remembers you, and you can read what it remembers.** The You tab lists what seems to help, what matters to you and what gets to you. Edit or delete any line.
 - **The people in your life get their own pages**, with shared moments and insights, so tonight's meditation can know who "my dad" is.
 - **Habits come from what helps.** If a walk before bed keeps showing up, turn it into a habit goal and check in from your Apple Watch. No streaks.
@@ -22,7 +22,7 @@ A library can't show you this part, so here's an ordinary Tuesday for someone wh
 
 **3:30 p.m.** The afternoon slump hits hard. You start Breathe on your Apple Watch at your desk. Two minutes of haptic breathing that keeps going with your wrist down and the screen off.
 
-**10:15 p.m.** In bed, the evening conversation opens on your dad, because that's what you wrote and where your mood dropped. Auserene already knows who he is and that you mentioned his doctor's appointment last week, so it asks how the news landed. Ten minutes of talking later, the conversation is your journal entry. You never wrote a paragraph.
+**10:15 p.m.** In bed, the evening conversation opens on your dad, because that's what you wrote and where your mood dropped. Auserene already knows who he is and that you mentioned his doctor's appointment last week, so it asks how the news landed. Ten minutes of talking later, the conversation is a summary of your day. You never wrote a paragraph.
 
 **10:30 p.m.** You make tonight's meditation. Twenty-five minutes, rain underneath, your name said the way you say it, and the part about setting the worry down for the night is about your dad's surgery, not a script recorded for millions of people. Once you've heard it, it plays offline. On other nights you play a session from the sleep journey instead.
 
@@ -83,7 +83,7 @@ Auserene is an AI journal for iPhone and iPad with meditation built in, plus a c
 - **Eight guided journeys** for sleep, an anxious mind, focus, pressure, self-kindness and noticing the good, a few minutes a day. Personalized journeys come with Premium.
 - **Breathing, anywhere.** Sessions keep running on the Lock Screen, and Breathe on Apple Watch guides you with haptics.
 - **Notes your way.** Type a line, snap a photo, record a voice note up to 10 minutes in any of over 100 languages, or scan a handwritten page into text on your phone. Everything you leave is what the evening conversation reads.
-- **The evening conversation.** Auserene reads your day and asks about the parts that seem to matter. The conversation becomes your entry.
+- **The evening conversation.** Auserene reads your day and asks about the parts that seem to matter. The conversation becomes a summary of your day.
 - **Chat any time.** It already knows your people and your context. Have replies read aloud, or go incognito. Thirteen guided conversations include settle your body, loosen a worry, a kinder voice and three good things.
 - **Memory you can read.** The You tab lists what Auserene has learned: what seems to help, what matters to you, what gets to you, threads still open. Edit or delete any line.
 - **People.** A page for everyone who matters, with shared moments and insights built from what you've said.

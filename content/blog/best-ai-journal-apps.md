@@ -12,7 +12,7 @@ Memory cuts across all of these. It decides whether the app knows on Thursday wh
 
 | App | Best for | AI features | Platforms | Free tier | Price (US) | Privacy notes |
 |---|---|---|---|---|---|---|
-| Auserene (ours) | One journal where notes, conversation, meditation, memory, people and goals all connect | Evening conversation that writes the entry, chat any time, 13 guided conversations, memory you can read and edit, a meditation written from your day, voice notes, handwriting scan, Feelings Wheel, moods by month, what helps, week in review, people pages with relationship insights, habit goals from insights, Help me write | iPhone, iPad, Apple Watch (companion: Breathe, mood, habit check-ins, quick notes); Android and web in the works | Yes, no time limit: notes with photos and scanning, mood logging, an evening walk through your notes on your own, 3 Help me write a day, free guided journeys and ambient sounds, habit goals, people, widgets | $11.99/month or $105.99/year; 7 days free | AES-256 at rest with a key unique to you, TLS in transit; AI that reads your words under zero data retention, barred from training; no ads or ad trackers; not end-to-end encrypted |
+| Auserene (ours) | One journal where notes, conversation, meditation, memory, people and goals all connect | Evening conversation that becomes a summary of the day, chat any time, 13 guided conversations, memory you can read and edit, a meditation written from your day, voice notes, handwriting scan, Feelings Wheel, moods by month, what helps, week in review, people pages with relationship insights, habit goals from insights, Help me write | iPhone, iPad, Apple Watch (companion: Breathe, mood, habit check-ins, quick notes); Android and web in the works | Yes, no time limit: notes with photos and scanning, mood logging, an evening walk through your notes on your own, 3 Help me write a day, free guided journeys and ambient sounds, habit goals, people, widgets | $11.99/month or $105.99/year; 7 days free | AES-256 at rest with a key unique to you, TLS in transit; AI that reads your words under zero data retention, barred from training; no ads or ad trackers; not end-to-end encrypted |
 | Rosebud | Guided prompts, weekly reports, phone and web | Chat-style journaling, long-term memory (paid), voice journaling, weekly reports, guided journals | iOS, Android, web | Retired September 30, 2026; free trial offered | $12.99/month or $107.99/year | Encrypted in transit and at rest; AI providers under BAAs and zero-data-retention agreements; data sent to them anonymized; end-to-end encryption not stated |
 | Day One | A long-term archive with optional AI | Gold only: Daily Chat, Go Deeper prompts, summaries, titles, image generation | iPhone, iPad, Mac, Android, Windows, web | Basic: unlimited text entries, 1 photo per entry, 1 device | Silver $49.99/year, Gold $74.99/year; 1-month trial | End-to-end encryption available; AI processing temporarily lifts it; entries not used for training without permission |
 | Mindsera | Analysis of emotions, themes and patterns | Comments from "Minds," voice Call Mode, emotion tracking, Ask Your Journal, summaries | iPhone, Android, web | Curious: basic journaling, habit tracking, AI prompting | $14.99/month or $129/year | Encrypted at rest and in transit; not end-to-end encrypted; journal content not used to train AI models |
@@ -87,7 +87,7 @@ Read this section knowing we wrote it. Auserene is an AI journal for iPhone and 
 
 **6:30 p.m.** On the bus you start Breathe on your Apple Watch. Two minutes of haptic breathing with your wrist down and the screen off.
 
-**9:30 p.m.** The evening conversation opens on the rent, because that's what you wrote and where your mood dropped. It remembers you mentioned saving for a move last week, so it asks whether this changes the plan. Ten minutes later, the conversation is your journal entry.
+**9:30 p.m.** The evening conversation opens on the rent, because that's what you wrote and where your mood dropped. It remembers you mentioned saving for a move last week, so it asks whether this changes the plan. Ten minutes later, the conversation is a summary of your day.
 
 **9:45 p.m.** You make tonight's meditation, 15 minutes with rain underneath and your name said the way you say it, written from that conversation.
 
@@ -98,7 +98,7 @@ Read this section knowing we wrote it. Auserene is an AI journal for iPhone and 
 What you get:
 
 - **Notes your way.** Text, a photo, a voice note up to 10 minutes transcribed in over 100 languages, or a handwritten page scanned into text on your phone. "Help me write" offers three ways to start.
-- **The evening conversation.** It reads your day, asks about what matters, and becomes your entry.
+- **The evening conversation.** It reads your day, asks about what matters, and becomes a summary of your day.
 - **A meditation from your day.** 5, 15 or 25 minutes, with 11 ambient sounds, offline once you've heard it. Plus eight guided journeys for sleep, an anxious mind, focus and more.
 - **Chat any time.** It knows your people and your context. Share a photo, have replies read aloud, or go incognito. Thirteen guided conversations for when you need a way in.
 - **Memory you can read.** The You tab lists what seems to help, what matters to you, what gets to you and threads still open, in plain sentences you can edit or delete.

@@ -41,7 +41,7 @@ That's the difference. Mindsera hands you sharp tools for analyzing an entry you
 | | Auserene | Mindsera |
 |---|---|---|
 | Best for | One journal where notes, conversation, meditation, memory, people and goals all connect | Analyzing your thinking: frameworks, emotion analysis, personality, Minds comments |
-| How you journal | Quick notes all day (text, photo, voice, scanned page, mood), then an evening conversation that writes the entry; chat any time | Write, speak or scan a page; Go Deeper prompts; morning and evening rituals; 52+ frameworks |
+| How you journal | Quick notes all day (text, photo, voice, scanned page, mood), then an evening conversation that becomes a summary of the day; chat any time | Write, speak or scan a page; Go Deeper prompts; morning and evening rituals; 52+ frameworks |
 | Meditation | A guided meditation written from your day (5, 15 or 25 minutes), 8 guided journeys, 11 ambient sounds, offline playback | Not stated |
 | AI memory | Every memory listed in plain sentences you can edit or delete; knows who's who | Memory Profile on Genius; you can view, edit and delete it |
 | People | A page for each person: shared moments, relationship insights | Relationships are one category in the Memory Profile |
@@ -62,7 +62,7 @@ That's the difference. Mindsera hands you sharp tools for analyzing an entry you
 Auserene is an AI journal for iPhone and iPad, with a companion app for Apple Watch. Here's what's inside, and what each part hands to the others.
 
 - **Notes your way.** Type a line, snap a photo, record a voice note up to 10 minutes in any of over 100 languages, or scan a handwritten page into text on your phone. Stuck? "Help me write" offers three ways to start. Everything you leave is what the evening conversation reads.
-- **The evening conversation.** Auserene reads your day and asks about the parts that seem to matter. The conversation becomes your entry.
+- **The evening conversation.** Auserene reads your day and asks about the parts that seem to matter. The conversation becomes a summary of your day.
 - **A meditation from your day.** 5, 15 or 25 minutes, written from tonight's conversation, read with your name, with 11 ambient sounds to mix underneath. It plays offline once you've heard it.
 - **Chat any time.** A conversation that already knows your people and your context. Share a photo, have replies read aloud, or go incognito. When you want structure, 13 guided conversations (untangle a thought, loosen a worry, a kinder voice, think it through) and personal conversation ideas written from what you've talked about lately.
 - **Insight you can read.** The You tab lists what Auserene has learned: what seems to help, what matters to you, what gets to you, threads still open. Edit or delete any line.

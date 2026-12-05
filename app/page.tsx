@@ -34,7 +34,7 @@ const DAY: { n: string; when: string; icon: string; title: string; body: string;
     when: "Before bed",
     icon: "moon",
     title: "Meditate on your day",
-    body: "The conversation becomes the day’s journal entry. Then Auserene makes a meditation from it, with your own words woven in and your name said the way you say it.",
+    body: "The conversation becomes the day’s summary. Then Auserene makes a meditation from it, with your own words woven in and your name said the way you say it.",
     screen: "meditation",
   },
 ];
@@ -152,7 +152,7 @@ const PREMIUM = [
   "Evening conversations, and a chat any time of day",
   "Memory across every note and chat",
   "A meditation made from each day",
-  "Journal entries written from your conversations",
+  "A summary of your day, written from your conversation",
   "Voice notes",
   "Remembers the people you mention, on its own",
 ];
@@ -305,7 +305,7 @@ export default function Home() {
           <p className="eyebrow">Privacy</p>
           <h2 className="h2">Your journal is not a data source</h2>
           <p className="section-sub">
-            No person ever reads your journal. The AI sees it just long enough to reply, and doesn&rsquo;t keep it.
+            No one on our team reads your journal unless you choose to share a conversation with us. The AI that reads it keeps nothing after it replies.
           </p>
         </Reveal>
         <div className="privacy-grid">

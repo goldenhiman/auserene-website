@@ -22,7 +22,7 @@ A feature list can't show this part, so here's an ordinary Tuesday.
 
 **6:40 p.m.** On the train home you start Breathe on your Apple Watch. Two minutes of haptic breathing with your phone in your pocket and your wrist down.
 
-**9:30 p.m.** The evening conversation opens on the call, because that's what you wrote and where your mood dropped. Auserene already knows who "my sister" is and that something like this came up two weeks ago, so it asks whether it's the same thing. Ten minutes of talking later, the conversation is your journal entry. You never wrote a paragraph.
+**9:30 p.m.** The evening conversation opens on the call, because that's what you wrote and where your mood dropped. Auserene already knows who "my sister" is and that something like this came up two weeks ago, so it asks whether it's the same thing. Ten minutes of talking later, the conversation is a summary of your day. You never wrote a paragraph.
 
 **9:45 p.m.** You make tonight's meditation. Fifteen minutes, rain underneath, your name said the way you say it, and the part about putting something down is about that call, not a script recorded for millions of people.
 
@@ -39,7 +39,7 @@ That's the difference. Rosebud has a diary, a mood tracker, a goal tracker and a
 | | Auserene | Rosebud |
 |---|---|---|
 | Best for | One journal where notes, conversation, meditation, memory, people and goals all connect | Guided, therapy-informed journaling with prompts and weekly reports |
-| How you journal | Quick notes all day (text, photo, voice, scanned page, mood), then an evening conversation that writes the entry; chat any time | Daily diary with follow-up questions, morning intention, evening reflection, guided and custom journals |
+| How you journal | Quick notes all day (text, photo, voice, scanned page, mood), then an evening conversation that becomes a summary of the day; chat any time | Daily diary with follow-up questions, morning intention, evening reflection, guided and custom journals |
 | Meditation | A guided meditation written from your day (5, 15 or 25 minutes), 8 guided journeys, 11 ambient sounds, offline playback | Not stated |
 | AI memory | Every memory listed in plain sentences you can edit or delete; knows who's who | Long-term memory for Bloom subscribers; viewing or editing memories not stated |
 | People | A page for each person: shared moments, relationship insights | "Cast of Characters" in the weekly report |
@@ -59,7 +59,7 @@ That's the difference. Rosebud has a diary, a mood tracker, a goal tracker and a
 Auserene is an AI journal for iPhone and iPad, with a companion app for Apple Watch. Here's what's inside, and what each part hands to the others.
 
 - **Notes your way.** Type a line, snap a photo, record a voice note up to 10 minutes in any of over 100 languages, or scan a handwritten page into text on your phone. Stuck? "Help me write" offers three ways to start. Everything you leave is what the evening conversation reads.
-- **The evening conversation.** Auserene reads your day and asks about the parts that seem to matter. The conversation becomes your entry.
+- **The evening conversation.** Auserene reads your day and asks about the parts that seem to matter. The conversation becomes a summary of your day.
 - **A meditation from your day.** 5, 15 or 25 minutes, written from tonight's conversation, read with your name, with 11 ambient sounds to mix underneath. It plays offline once you've heard it.
 - **Chat any time.** A conversation that already knows your people and your context. Share a photo, have replies read aloud, or go incognito. When you don't know where to start, 13 guided conversations (untangle a thought, settle your body, loosen a worry, think it through) and personal conversation ideas written from what you've talked about lately.
 - **Memory you can read.** The You tab lists what Auserene has learned: what seems to help, what matters to you, what gets to you, threads still open. Edit or delete any line.

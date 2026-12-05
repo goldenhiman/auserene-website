@@ -16,7 +16,7 @@ A few seconds during the day, a few minutes in the evening.
 
 1. During the day. Write a line as things happen. A thought, a mood, half a sentence. It takes seconds, and skipping a day costs you nothing.
 2. In the evening. Talk it through. A short conversation about how the day actually went. Auserene reads your notes first, asks about the parts that matter, and remembers what you said last week.
-3. Before bed. Meditate on your day. The conversation becomes the day's journal entry. Then Auserene makes a meditation from it, with your own words woven in and your name said the way you say it.
+3. Before bed. Meditate on your day. The conversation becomes the day's summary. Then Auserene makes a meditation from it, with your own words woven in and your name said the way you say it.
 
 ## Memory: it gets to know you, and shows its work
 
@@ -64,7 +64,7 @@ Privacy policy: https://www.auserene.com/privacy-policy
 
 Free ($0, forever): notes, as many as you like, with photos and page scanning; mood logging; an evening walk through your notes, on your own; three "Help me write" nudges a day; all free guided journeys and ambient sounds; habit goals and reminders; people you add yourself; widgets.
 
-Premium ($105.99 a year, which works out to $8.83 a month; or $11.99 a month): everything in Free, plus evening conversations and a chat any time of day; memory across every note and chat; a meditation made from each day; journal entries written from your conversations; voice notes; remembers the people you mention, on its own. Every plan starts with 7 days free. Cancel any time in your App Store subscription settings.
+Premium ($105.99 a year, which works out to $8.83 a month; or $11.99 a month): everything in Free, plus evening conversations and a chat any time of day; memory across every note and chat; a meditation made from each day; a summary of your day, written from your conversation; voice notes; remembers the people you mention, on its own. Every plan starts with 7 days free. Cancel any time in your App Store subscription settings.
 
 ## Questions
 
