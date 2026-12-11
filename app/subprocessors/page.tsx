@@ -14,7 +14,7 @@ export default function Subprocessors() {
   return (
     <PolicyShell>
         <h1>Subprocessors</h1>
-        <p className="policy-meta">Last updated: 4 December 2026</p>
+        <p className="policy-meta">Last updated: 12 December 2026</p>
 
         <p>
           This page lists the third-party companies (&ldquo;subprocessors&rdquo;)
@@ -141,16 +141,21 @@ export default function Subprocessors() {
           </table>
         </div>
 
-        <h2>Text-to-speech providers</h2>
+        <h2>Text-to-speech provider</h2>
         <p>
-          These receive only the short, generated meditation script to turn into
+          This receives only the short, generated meditation script to turn into
           audio.{" "}
           <strong>
-            They never receive your raw journal text or conversations.
+            It never receives your raw journal text or conversations.
           </strong>{" "}
           The script can reflect how your day felt and can include your
-          name. Inworld AI is not currently used under zero-data-retention terms
-          and may keep the script and the audio under its own policies.
+          name. It is processed under <strong>zero-data-retention</strong>{" "}
+          terms: the script is not stored after the audio is made. The finished
+          audio waits behind a private, signed link for up to one day so our
+          server can collect it, and is then removed. Until 12 December 2026 we
+          used Inworld AI directly, without zero-data-retention terms; it may
+          still hold scripts and audio from before that date under its own
+          policies until they are deleted.
         </p>
         <div className="policy-table-wrap">
           <table>
@@ -164,10 +169,13 @@ export default function Subprocessors() {
             <tbody>
               <tr>
                 <td>
-                  <strong>Inworld AI</strong>
+                  <strong>Cloudflare</strong> (running Inworld AI&rsquo;s voice model)
                 </td>
                 <td>Voices generated meditation scripts and your name</td>
-                <td>Short generated script text, your name and its pronunciation</td>
+                <td>
+                  Short generated script text, your name and its pronunciation;
+                  zero data retention for the script, audio kept up to one day
+                </td>
               </tr>
             </tbody>
           </table>
