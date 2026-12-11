@@ -17,7 +17,7 @@ export default function PrivacyPolicy() {
     <PolicyShell>
         <h1>Privacy Policy</h1>
         <p className="policy-meta">
-          Last updated: 4 December 2026 &middot; Effective: 4 December 2026
+          Last updated: 12 December 2026 &middot; Effective: 12 December 2026
         </p>
 
         <h2>Who we are</h2>
@@ -477,8 +477,8 @@ export default function PrivacyPolicy() {
             for training.
           </li>
           <li>
-            <strong>Text-to-speech provider &mdash; Inworld AI.</strong>{" "}
-            It receives only the{" "}
+            <strong>Text-to-speech provider &mdash; Cloudflare</strong>{" "}
+            (running Inworld AI&rsquo;s voice model). It receives only the{" "}
             <strong>short, generated meditation script</strong> to turn into
             audio.{" "}
             <strong>
@@ -486,13 +486,17 @@ export default function PrivacyPolicy() {
             </strong>{" "}
             The script is written by our language model and can reflect how your
             day felt. It can include your name, in a greeting or a
-            closing line, and Inworld also voices your name when you choose how
+            closing line, and it also voices your name when you choose how
             it is pronounced. We don&rsquo;t send your email address or account
-            ID. This provider is not currently used under zero-data-retention
-            terms: Inworld may keep the script and the audio under its own
-            policies, and it does not publish a fixed period for this. Its terms
-            say it does not train its generally available models on this
-            content, except feedback and content flagged for a safety review.
+            ID. It processes the script under{" "}
+            <strong>zero-data-retention</strong> terms: neither Cloudflare nor
+            Inworld AI stores the script after the audio is made. The finished
+            audio waits at Cloudflare behind a private, signed link for up to
+            one day so our server can collect it, and is then removed. Until 12
+            December 2026 we sent these scripts to Inworld AI directly, without
+            zero-data-retention terms, so Inworld may still hold scripts and
+            audio from before that date under its own policies until they are
+            deleted.
           </li>
         </ul>
         <p>
@@ -676,9 +680,9 @@ export default function PrivacyPolicy() {
           <li>
             <strong>AI providers</strong> delete the content we send them on their
             own schedules: immediately, for the zero-data-retention providers named
-            above, and under their own policies for Together AI (the art scene)
-            and Inworld AI (the meditation script and its audio), which may keep
-            it longer.
+            above; within a day for the finished meditation audio at Cloudflare;
+            and under their own policies for Together AI (the art scene), and for
+            Inworld AI for anything sent to it before 12 December 2026.
           </li>
         </ul>
 
