@@ -1671,6 +1671,20 @@ body {
   max-height: min(78vh, 52rem);
   object-fit: cover;
 }
+.post-cover:has(figcaption) {
+  background: none;
+}
+.post-cover figcaption {
+  padding: 0.6rem 1.25rem 0;
+  text-align: center;
+  font-size: 0.8125rem;
+  line-height: 1.45;
+  color: var(--ink-m);
+}
+.post-cover figcaption a {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
 .post-byline {
   display: flex;
   align-items: center;

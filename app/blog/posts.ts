@@ -9,6 +9,9 @@ import type { ScreenKey } from "../home/phone";
 const DIR = path.join(process.cwd(), "content", "blog");
 
 const ORDER: { slug: string; published: string; updated?: string }[] = [
+  { slug: "year-end-reflection-questions", published: "2026-12-22" },
+  { slug: "new-years-resolutions", published: "2026-12-22" },
+  { slug: "stop-thinking-about-work", published: "2026-12-22" },
   { slug: "auserene-vs-day-one", published: "2026-11-19" },
   { slug: "day-one-alternatives", published: "2026-11-19" },
   { slug: "auserene-vs-stoic", published: "2026-11-19" },
@@ -47,6 +50,9 @@ export interface PostMeta {
   primaryKeyword: string;
   keywords: string[];
   feature: string;
+  /** CSS object-position for the cover, when the default centre crop cuts the subject */
+  artPosition?: string;
+  artCredit?: { artist: string; title: string; year: string; museum: string; url: string };
   faq: { q: string; a: string }[];
   published: string;
   updated: string;
@@ -129,6 +135,8 @@ function readMeta(entry: (typeof ORDER)[number]): PostMeta {
     primaryKeyword: raw.primaryKeyword,
     keywords: raw.keywords ?? [],
     feature: raw.feature,
+    artPosition: raw.artPosition,
+    artCredit: raw.artCredit,
     faq: raw.faq ?? [],
     published: entry.published,
     updated: entry.updated ?? entry.published,
