@@ -23,13 +23,13 @@ const TOPICS: { id: string; name: string; blurb: string; slugs: string[] }[] = [
     id: "start",
     name: "Getting started",
     blurb: "What to write, on paper or a phone, and how to keep at it.",
-    slugs: ["what-to-write-in-a-journal", "paper-vs-digital-journal", "habits-that-stick", "journaling-statistics"],
+    slugs: ["what-to-write-in-a-journal", "paper-vs-digital-journal", "habits-that-stick", "new-years-resolutions", "journaling-statistics"],
   },
   {
     id: "worry",
     name: "Worry and overthinking",
     blurb: "For the thoughts that loop, and the ones that wait until bedtime.",
-    slugs: ["journaling-for-anxiety", "rumination-vs-reflection", "journal-prompts-for-overthinking", "racing-thoughts-at-night"],
+    slugs: ["journaling-for-anxiety", "rumination-vs-reflection", "journal-prompts-for-overthinking", "racing-thoughts-at-night", "stop-thinking-about-work"],
   },
   {
     id: "feelings",
@@ -41,7 +41,7 @@ const TOPICS: { id: string; name: string; blurb: string; slugs: string[] }[] = [
     id: "evening",
     name: "Evenings and meditation",
     blurb: "Closing the day, and a meditation that knows what it held.",
-    slugs: ["evening-reflection-questions", "personalized-meditation", "chatgpt-as-a-journal"],
+    slugs: ["evening-reflection-questions", "year-end-reflection-questions", "personalized-meditation", "chatgpt-as-a-journal"],
   },
 ];
 

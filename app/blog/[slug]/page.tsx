@@ -111,7 +111,16 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
           <p className="post-dek">{post.dek}</p>
           {art && (
             <figure className="post-cover">
-              <img src={art.large} srcSet={art.srcSet} sizes="100vw" alt="" width={2400} height={1600} fetchPriority="high" decoding="async" />
+              <img src={art.large} srcSet={art.srcSet} sizes="100vw" alt="" width={2400} height={1600} style={{ objectPosition: post.artPosition }} fetchPriority="high" decoding="async" />
+              {post.artCredit && (
+                <figcaption>
+                  {post.artCredit.artist},{" "}
+                  <a href={post.artCredit.url} target="_blank" rel="noopener">
+                    <cite>{post.artCredit.title}</cite>
+                  </a>
+                  , {post.artCredit.year}. {post.artCredit.museum}.
+                </figcaption>
+              )}
             </figure>
           )}
           <div className="post-byline">
